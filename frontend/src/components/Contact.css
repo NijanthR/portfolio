@@ -22,7 +22,7 @@
 .numbered-heading.center::before {
     margin-right: 10px;
     font-size: 14px;
-    bottom: 0;
+    bottom: 1;
 }
 
 .numbered-heading.center::after {
